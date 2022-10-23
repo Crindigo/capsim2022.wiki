@@ -1,3 +1,4 @@
+```
 optimized 48x vacuum tube
 9 copper
 4 redstone
@@ -18,3 +19,4 @@ coal = 128
 basic 1x vacuum tube
 1 iron, 2 coal, 1 sand, 1/9 flint, 1.5 copper
 256 + 256 + 1 + 1 + 192 = 706
+```
